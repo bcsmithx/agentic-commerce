@@ -1,0 +1,12 @@
+# Environment files
+.env
+.env.*
+
+# Secret files
+*.pem
+*.key
+credentials*.json
+*token*
+
+# OS files
+.DS_Store
