@@ -39,8 +39,8 @@ Replace `YYYY-MM-DD-slug` with the folder name and `<file>` with the file name.
 
 Use either method:
 
-- In Google Sheets, choose **File > Import**, select the URL option, and paste the raw URL.
 - In a cell, enter the formula `=IMPORTDATA("raw-url")`, replacing `raw-url` with the raw URL of the CSV.
+- Download the CSV from the raw link. Then, in Google Sheets, choose **File > Import > Upload** and select the downloaded file.
 
 ## Verify a claim
 
